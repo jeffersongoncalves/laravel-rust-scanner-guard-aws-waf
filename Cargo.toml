@@ -10,7 +10,8 @@ keywords = ["laravel", "aws", "waf", "security", "denylist"]
 
 [dependencies]
 aws-config = { version = "1", features = ["behavior-version-latest"] }
-aws-sdk-wafv2 = "1"
+# No default "rustls" feature: it pulls the legacy hyper 0.14 client with rustls 0.21.
+aws-sdk-wafv2 = { version = "1", default-features = false, features = ["default-https-client", "rt-tokio"] }
 hex = "0.4"
 laravel-rust = { version = "0.1.6", default-features = false }
 laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
