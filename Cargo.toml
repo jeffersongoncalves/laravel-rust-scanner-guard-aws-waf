@@ -1,0 +1,24 @@
+[package]
+name = "laravel-rust-scanner-guard-aws-waf"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "AWS WAF denylist sink for laravel-rust-scanner-guard: replaces WAF IP sets with the bans, blocked by a web ACL rule"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf"
+keywords = ["laravel", "aws", "waf", "security", "denylist"]
+
+[dependencies]
+aws-config = { version = "1", features = ["behavior-version-latest"] }
+aws-sdk-wafv2 = "1"
+hex = "0.4"
+laravel-rust = { version = "0.1.6", default-features = false }
+laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
+serde_json = "1"
+sha2 = "0.11"
+tracing = "0.1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.6", default-features = false, features = ["database-sqlite"] }
+laravel-rust-visitor-fingerprint = { git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
