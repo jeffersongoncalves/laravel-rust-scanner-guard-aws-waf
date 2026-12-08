@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-aws-waf](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
-laravel-rust-scanner-guard-aws-waf = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf" }
+laravel-rust-scanner-guard = "0.2"
+laravel-rust-scanner-guard-aws-waf = "0.2"
 ```
 
 ```rust
